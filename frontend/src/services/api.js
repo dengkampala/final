@@ -3,12 +3,12 @@ import { API_URL, TOKEN_KEY, REFRESH_TOKEN_KEY, USER_KEY } from '../utils/consta
 
 // When using Vite proxy, API_URL is just '/api' and requests go through the proxy
 // For the refresh token call we need the direct backend URL
-const DIRECT_API_URL = 'http://localhost:4000/api';
+const DIRECT_API_URL = import.meta.env.VITE_API_URL || 'http://localhost:4000/api';
 
 const api = axios.create({
   baseURL: API_URL,
   headers: { 'Content-Type': 'application/json' },
-  timeout: 15000,
+  timeout: 60000,
 });
 
 // Attach access token to every request

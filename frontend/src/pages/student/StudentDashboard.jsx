@@ -126,7 +126,7 @@ export default function StudentDashboard() {
             {notifications.length === 0 ? (
               <p style={{ color: '#9ca3af', fontSize: 13 }}>No notifications yet.</p>
             ) : notifications.map(n => (
-              <div key={n._id} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid #f9fafb', background: n.isRead ? 'none' : '#f0f7ff', margin: '0 -20px', padding: '10px 20px' }}>
+              <div key={n._id} style={{ display: 'flex', gap: 12, borderBottom: '1px solid #f9fafb', background: n.isRead ? 'none' : '#f0f7ff', margin: '0 -20px', padding: '10px 20px' }}>
                 <div style={{ width: 8, height: 8, borderRadius: '50%', background: n.isRead ? '#d1d5db' : '#3b82f6', marginTop: 6, flexShrink: 0 }} />
                 <div>
                   <p style={{ fontWeight: 600, fontSize: 13, color: '#111827' }}>{n.title}</p>
